@@ -1,0 +1,14 @@
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\bin\Debug\net8.0\ДЗ C#  1.exe
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\bin\Debug\net8.0\ДЗ C#  1.deps.json
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\bin\Debug\net8.0\ДЗ C#  1.runtimeconfig.json
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\bin\Debug\net8.0\ДЗ C#  1.dll
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\bin\Debug\net8.0\ДЗ C#  1.pdb
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.AssemblyInfoInputs.cache
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.AssemblyInfo.cs
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.csproj.CoreCompileInputs.cache
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.dll
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\refint\ДЗ C#  1.dll
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.pdb
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ДЗ C#  1.genruntimeconfig.cache
+C:\Users\Maxym\Desktop\ДЗ C#  1\ДЗ C#  1\obj\Debug\net8.0\ref\ДЗ C#  1.dll
